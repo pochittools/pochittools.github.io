@@ -6,12 +6,12 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>タイムコード計算機｜尺の足し算・フレーム変換・ドロップフレーム対応｜ぽちっと</title>
-<meta name="description" content="タイムコードの足し算・引き算、IN点・OUT点からの尺、フレーム数・秒との変換、23.976・29.97DF・59.94などのレート変換、CM尺のチェックができる無料ツール。ドロップフレーム対応。現役ビデオエンジニア制作。">
+<meta name="description" content="タイムコードの足し算・引き算、IN点・OUT点からの尺、フレーム数・秒との変換（25フレームは何秒？などの早見表つき）、23.976・29.97DF・59.94などのレート変換、CM尺のチェックができる無料ツール。ドロップフレーム対応。現役ビデオエンジニア制作。">
 <link rel="canonical" href="https://pochittools.github.io/timecode/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ぽちっと">
 <meta property="og:title" content="タイムコード計算機｜尺の足し算・フレーム変換・ドロップフレーム対応｜ぽちっと">
-<meta property="og:description" content="タイムコードの足し算・引き算、IN点・OUT点からの尺、フレーム数・秒との変換、23.976・29.97DF・59.94などのレート変換、CM尺のチェックができる無料ツール。ドロップフレーム対応。現役ビデオエンジニア制作。">
+<meta property="og:description" content="タイムコードの足し算・引き算、IN点・OUT点からの尺、フレーム数・秒との変換（25フレームは何秒？などの早見表つき）、23.976・29.97DF・59.94などのレート変換、CM尺のチェックができる無料ツール。ドロップフレーム対応。現役ビデオエンジニア制作。">
 <meta property="og:url" content="https://pochittools.github.io/timecode/">
 <meta property="og:image" content="https://pochittools.github.io/og/default.png">
 <meta property="og:image:width" content="1200">
@@ -423,6 +423,36 @@ article p a:hover, .about p a:hover { background: var(--marker); color: #1A1A2E;
     </div>
   </section>
 
+  <section class="card fr-table" id="frames-sec">
+    <h2>フレーム数は何秒？ 早見表</h2>
+    <p class="lead">「25フレームは何秒？」のように、フレーム数を秒に直した表です。同じフレーム数でも、フレームレートによって秒数が変わります（小数第3位まで・それ以下は四捨五入）。</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>フレーム数</th><th>24fps</th><th>25fps</th><th>29.97fps</th><th>30fps</th><th>59.94fps</th><th>60fps</th></tr></thead>
+        <tbody>
+          <tr><td class="num">1フレーム</td><td class="num">0.042秒</td><td class="num">0.04秒</td><td class="num">0.033秒</td><td class="num">0.033秒</td><td class="num">0.017秒</td><td class="num">0.017秒</td></tr>
+          <tr><td class="num">2フレーム</td><td class="num">0.083秒</td><td class="num">0.08秒</td><td class="num">0.067秒</td><td class="num">0.067秒</td><td class="num">0.033秒</td><td class="num">0.033秒</td></tr>
+          <tr><td class="num">3フレーム</td><td class="num">0.125秒</td><td class="num">0.12秒</td><td class="num">0.1秒</td><td class="num">0.1秒</td><td class="num">0.05秒</td><td class="num">0.05秒</td></tr>
+          <tr><td class="num">5フレーム</td><td class="num">0.208秒</td><td class="num">0.2秒</td><td class="num">0.167秒</td><td class="num">0.167秒</td><td class="num">0.083秒</td><td class="num">0.083秒</td></tr>
+          <tr><td class="num">6フレーム</td><td class="num">0.25秒</td><td class="num">0.24秒</td><td class="num">0.2秒</td><td class="num">0.2秒</td><td class="num">0.1秒</td><td class="num">0.1秒</td></tr>
+          <tr><td class="num">10フレーム</td><td class="num">0.417秒</td><td class="num">0.4秒</td><td class="num">0.334秒</td><td class="num">0.333秒</td><td class="num">0.167秒</td><td class="num">0.167秒</td></tr>
+          <tr><td class="num">12フレーム</td><td class="num">0.5秒</td><td class="num">0.48秒</td><td class="num">0.4秒</td><td class="num">0.4秒</td><td class="num">0.2秒</td><td class="num">0.2秒</td></tr>
+          <tr><td class="num">15フレーム</td><td class="num">0.625秒</td><td class="num">0.6秒</td><td class="num">0.501秒</td><td class="num">0.5秒</td><td class="num">0.25秒</td><td class="num">0.25秒</td></tr>
+          <tr><td class="num">20フレーム</td><td class="num">0.833秒</td><td class="num">0.8秒</td><td class="num">0.667秒</td><td class="num">0.667秒</td><td class="num">0.334秒</td><td class="num">0.333秒</td></tr>
+          <tr><td class="num">24フレーム</td><td class="num">1秒</td><td class="num">0.96秒</td><td class="num">0.801秒</td><td class="num">0.8秒</td><td class="num">0.4秒</td><td class="num">0.4秒</td></tr>
+          <tr><td class="num">25フレーム</td><td class="num">1.042秒</td><td class="num">1秒</td><td class="num">0.834秒</td><td class="num">0.833秒</td><td class="num">0.417秒</td><td class="num">0.417秒</td></tr>
+          <tr><td class="num">30フレーム</td><td class="num">1.25秒</td><td class="num">1.2秒</td><td class="num">1.001秒</td><td class="num">1秒</td><td class="num">0.501秒</td><td class="num">0.5秒</td></tr>
+          <tr><td class="num">48フレーム</td><td class="num">2秒</td><td class="num">1.92秒</td><td class="num">1.602秒</td><td class="num">1.6秒</td><td class="num">0.801秒</td><td class="num">0.8秒</td></tr>
+          <tr><td class="num">50フレーム</td><td class="num">2.083秒</td><td class="num">2秒</td><td class="num">1.668秒</td><td class="num">1.667秒</td><td class="num">0.834秒</td><td class="num">0.833秒</td></tr>
+          <tr><td class="num">60フレーム</td><td class="num">2.5秒</td><td class="num">2.4秒</td><td class="num">2.002秒</td><td class="num">2秒</td><td class="num">1.001秒</td><td class="num">1秒</td></tr>
+          <tr><td class="num">90フレーム</td><td class="num">3.75秒</td><td class="num">3.6秒</td><td class="num">3.003秒</td><td class="num">3秒</td><td class="num">1.502秒</td><td class="num">1.5秒</td></tr>
+          <tr><td class="num">120フレーム</td><td class="num">5秒</td><td class="num">4.8秒</td><td class="num">4.004秒</td><td class="num">4秒</td><td class="num">2.002秒</td><td class="num">2秒</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">ここにないフレーム数は、上の計算機の「変換」で「フレーム数」を選んで入力すると、タイムコードと実時間に直せます。</p>
+  </section>
+
   <a class="gacha-promo" href="../music-gacha/">
     <span class="gp-ic" aria-hidden="true"><svg viewBox="-2 -2 124 124"><circle cx="60" cy="62" r="57" fill="#fff" stroke="#1A1A2E" stroke-width="4"/><g stroke="#1A1A2E" stroke-width="3" stroke-linejoin="round"><ellipse cx="46" cy="100" rx="8" ry="5" fill="#FFD93D"/><ellipse cx="74" cy="100" rx="8" ry="5" fill="#FFD93D"/><rect x="26" y="76" width="68" height="20" rx="9" fill="#FFD93D"/><path d="M30 78 Q30 32 60 32 Q90 32 90 78 Z" fill="#FF5FA2"/></g><path d="M26 62 Q26 16 60 16 Q94 16 94 62" fill="none" stroke="#1A1A2E" stroke-width="5" stroke-linecap="round"/><rect x="17" y="52" width="13" height="22" rx="5" fill="#3D5AFE" stroke="#1A1A2E" stroke-width="3"/><rect x="90" y="52" width="13" height="22" rx="5" fill="#3D5AFE" stroke="#1A1A2E" stroke-width="3"/><path d="M44 59 q5 3 10 0 M66 59 q5 3 10 0 M57 67 q3 3 6 0" fill="none" stroke="#1A1A2E" stroke-width="3" stroke-linecap="round"/></svg></span>
     <span class="gp-text"><b>作業のおともに、今日の一曲</b><small>作者の邦楽プレイリスト322曲から、1日1回だけランダムに1曲。Spotifyですぐ聴けます。</small></span>
@@ -457,6 +487,10 @@ article p a:hover, .about p a:hover { background: var(--marker); color: #1A1A2E;
 
     <h2>よくある質問</h2>
     <dl>
+      <dt>25フレームは何秒？</dt>
+      <dd>フレームレートで変わります。25fpsならちょうど1秒、30fpsなら約0.833秒、29.97fpsなら約0.834秒、24fpsなら約1.042秒です。ほかのフレーム数は上の「フレーム数は何秒？ 早見表」で確認できます。</dd>
+      <dt>1フレームは何秒？</dt>
+      <dd>1秒をフレームレートで割った長さです。30fpsで約0.033秒（約33ミリ秒）、25fpsで0.04秒（40ミリ秒）、24fpsで約0.042秒、60fpsで約0.017秒です。</dd>
       <dt>29.97fpsの15秒は何フレーム？</dt>
       <dd>タイムコード上の00:00:15:00は、ドロップでもノンドロップでも450フレームです（頭の1分以内はフレーム番号が飛ばないため）。実時間では約15.015秒です。</dd>
       <dt>ドロップフレームで存在しないタイムコードは？</dt>
