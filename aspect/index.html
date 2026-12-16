@@ -5,13 +5,13 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-yLAI/CYlnOAy4rjqo2n3BZcBwOp5qjk9OkhcpmDQljw='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://open.spotify.com https://docs.google.com; frame-src https://open.spotify.com; form-action 'self'; base-uri 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>アスペクト比・解像度計算機｜計算方法と早見表｜ぽちっと</title>
-<meta name="description" content="アスペクト比の計算方法（最大公約数で割る）も解説。解像度からアスペクト比を調べる、比率からサイズを計算する、黒帯や見切れを測る。16:9・9:16・4:5・シネスコなどのプリセット付き。動画編集やSNS投稿に使える無料ツールです。">
+<title>アスペクト比・解像度計算機｜計算方法・確認方法と早見表｜ぽちっと</title>
+<meta name="description" content="アスペクト比の計算方法（最大公約数で割る）と、動画や写真のアスペクト比の確認方法（Windows・Mac・iPhone）も解説。解像度からアスペクト比を調べる、比率からサイズを計算する、黒帯や見切れを測る。16:9・9:16・4:5・シネスコなどのプリセット付き。動画編集やSNS投稿に使える無料ツールです。">
 <link rel="canonical" href="https://pochittools.github.io/aspect/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ぽちっと">
-<meta property="og:title" content="アスペクト比・解像度計算機｜計算方法と早見表｜ぽちっと">
-<meta property="og:description" content="アスペクト比の計算方法（最大公約数で割る）も解説。解像度からアスペクト比を調べる、比率からサイズを計算する、黒帯や見切れを測る。16:9・9:16・4:5・シネスコなどのプリセット付き。動画編集やSNS投稿に使える無料ツールです。">
+<meta property="og:title" content="アスペクト比・解像度計算機｜計算方法・確認方法と早見表｜ぽちっと">
+<meta property="og:description" content="アスペクト比の計算方法（最大公約数で割る）と、動画や写真のアスペクト比の確認方法（Windows・Mac・iPhone）も解説。解像度からアスペクト比を調べる、比率からサイズを計算する、黒帯や見切れを測る。16:9・9:16・4:5・シネスコなどのプリセット付き。動画編集やSNS投稿に使える無料ツールです。">
 <meta property="og:url" content="https://pochittools.github.io/aspect/">
 <meta property="og:image" content="https://pochittools.github.io/og/default.png">
 <meta property="og:image:width" content="1200">
@@ -449,6 +449,20 @@ article p a:hover, .about p a:hover { background: var(--marker); color: #1A1A2E;
       </table>
     </div>
     <p>このページの上の計算機に解像度を入れると、この計算を自動で行い、16:9やシネスコなど名前のついた比率にも照らし合わせて表示します。</p>
+
+    <h2 id="check">アスペクト比の確認方法（動画・写真の縦横を調べる）</h2>
+    <p>手元の動画や写真のアスペクト比を知るには、まず縦と横の画素数（解像度）を調べて、このページの上の計算機に入れます。画素数は、パソコンやスマホの標準機能で確認できます。</p>
+    <dl>
+      <dt>Windows</dt>
+      <dd>ファイルを右クリック →「プロパティ」→「詳細」タブ。動画は「フレーム幅」「フレーム高」、写真は「幅」「高さ」に画素数が出ます。</dd>
+      <dt>Mac</dt>
+      <dd>Finderでファイルを選んで「情報を見る」（command＋I）。「詳細情報」の欄に縦横の画素数が出ます。</dd>
+      <dt>iPhone</dt>
+      <dd>写真アプリで写真や動画を開き、上にスワイプするか「i」ボタンを押すと、「4032 × 3024」のように画素数が出ます。</dd>
+      <dt>動画編集ソフト</dt>
+      <dd>クリップのプロパティや情報の欄に、「1920 × 1080」のような解像度が表示されます。</dd>
+    </dl>
+    <p>たとえばiPhoneの写真で「4032 × 3024」と出たら、計算機に入れると 4:3 です。縦動画の「1080 × 1920」なら 9:16 になります。</p>
 
     <h2>よく使う解像度とアスペクト比</h2>
     <div class="table-wrap">
